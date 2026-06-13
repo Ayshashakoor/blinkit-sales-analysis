@@ -21,5 +21,4 @@ delivery data using Python, SQL and Power BI.
 - Blinkit_Dashboard.pbix → Power BI Dashboard
 - blinkit_master.csv → Cleaned dataset
 
-## Dashboard Preview
-[Add your screenshot here]
+
